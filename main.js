@@ -40,7 +40,7 @@ const observer = new IntersectionObserver((entries) => {
     });
 }, observerOptions);
 
-document.querySelectorAll('.portfolio-card, .company-card, .timeline-item').forEach((element, index) => {
+document.querySelectorAll('.company-card, .timeline-item').forEach((element, index) => {
     element.style.opacity = '0';
     element.style.transform = 'translateY(30px)';
     element.style.transition = `all 0.6s ease-out ${index * 0.1}s`;

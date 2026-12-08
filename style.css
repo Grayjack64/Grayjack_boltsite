@@ -317,89 +317,6 @@ h2 {
     left: 0;
 }
 
-/* Portfolio Grid */
-.portfolio-grid {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-    gap: 2.5rem;
-    max-width: 1200px;
-    margin: 0 auto;
-}
-
-.portfolio-card {
-    background: white;
-    padding: 2.5rem;
-    border-radius: 16px;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
-    transition: all 0.3s ease;
-    border: 1px solid rgba(0, 0, 0, 0.05);
-    display: flex;
-    flex-direction: column;
-}
-
-.portfolio-card:hover {
-    transform: translateY(-8px);
-    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.15);
-    border-color: #3498db;
-}
-
-.portfolio-icon {
-    font-size: 3rem;
-    margin-bottom: 1rem;
-}
-
-.portfolio-card h3 {
-    color: #2c3e50;
-    margin-bottom: 0.5rem;
-    font-size: 1.5rem;
-    font-weight: 600;
-}
-
-.portfolio-tagline {
-    color: #3498db;
-    font-weight: 600;
-    margin-bottom: 1rem;
-    font-size: 0.95rem;
-    text-transform: uppercase;
-    letter-spacing: 0.5px;
-}
-
-.portfolio-card p {
-    color: #5a6c7d;
-    line-height: 1.8;
-    margin-bottom: 1.5rem;
-    flex-grow: 1;
-}
-
-.portfolio-tech {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 0.5rem;
-    margin-bottom: 1.5rem;
-}
-
-.tech-tag {
-    background: #e8f4f8;
-    color: #2980b9;
-    padding: 0.4rem 0.8rem;
-    border-radius: 20px;
-    font-size: 0.85rem;
-    font-weight: 500;
-}
-
-.portfolio-link {
-    color: #3498db;
-    text-decoration: none;
-    font-weight: 600;
-    display: inline-flex;
-    align-items: center;
-    transition: color 0.3s ease;
-}
-
-.portfolio-link:hover {
-    color: #2980b9;
-}
-
 /* Companies Grid */
 .companies-grid {
     display: grid;
@@ -421,6 +338,41 @@ h2 {
 .company-card:hover {
     transform: translateY(-5px);
     box-shadow: 0 12px 40px rgba(0, 0, 0, 0.12);
+}
+
+.company-card.spotlight {
+    grid-column: 1 / -1;
+    border: 2px solid #3498db;
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 100%);
+    padding: 3rem;
+}
+
+.company-card.spotlight .company-header h3 {
+    color: #ffffff;
+    font-size: 2.2rem;
+}
+
+.company-card.spotlight .company-location {
+    color: #bdc3c7;
+}
+
+.company-card.spotlight .company-type {
+    color: #5dade2;
+    font-size: 0.95rem;
+}
+
+.company-card.spotlight p {
+    color: #ecf0f1;
+    font-size: 1.15rem;
+}
+
+.company-card.spotlight .company-link {
+    color: #5dade2;
+    font-size: 1.05rem;
+}
+
+.company-card.spotlight .company-link:hover {
+    color: #85c1e9;
 }
 
 .company-card.featured {
@@ -653,12 +605,18 @@ footer {
         height: 40px;
     }
 
-    .portfolio-grid {
-        grid-template-columns: 1fr;
-    }
+    
 
     .companies-grid {
         grid-template-columns: 1fr;
+    }
+
+    .company-card.spotlight {
+        padding: 2rem;
+    }
+
+    .company-card.spotlight .company-header h3 {
+        font-size: 1.8rem;
     }
 
     .timeline {
